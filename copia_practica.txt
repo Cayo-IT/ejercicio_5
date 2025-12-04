@@ -1,0 +1,5 @@
+Carlos Omar Sanchez Torrescano 
+4/12/2025
+pwd: Este comando te proporciona informacion sobre donde te encuentras, es decir, te muestra el directorio actual.
+history: Este comando te muestra el historial de comandos ejecutados.
+exit: Este comando te ayuda a cerrar la sesion o terminal.

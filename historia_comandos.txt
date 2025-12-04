@@ -1,0 +1,623 @@
+    1  date
+    2  pwd
+    3  ls
+    4  ls -l
+    5  cd ..
+    6  ls
+    7  ls -l
+    8  cd lcc_icc_77
+    9  cd ..
+   10  pwd
+   11  ls
+   12  clear
+   13  pwd
+   14  cd ..
+   15  ls
+   16  pwd
+   17  clear
+   18  pwd
+   19  ls -lh
+   20  ls /etc
+   21  mkdir prueba01
+   22  pwd
+   23  cd
+   24  pwd
+   25  ls -lh
+   26  mkdir prueba01
+   27  cd
+   28  ls -lh
+   29  ls
+   30  cd /etc
+   31  ls
+   32  ls -lh
+   33  pwd
+   34  ls ..
+   35  pwd
+   36  mkdir pruebaetc01
+   37  clear
+   38  cd
+   39  cd prueba01/
+   40  touch archivo.txt
+   41  ls -l
+   42  rm archivo.txt
+   43  ls
+   44  ls -l
+   45  cd ..
+   46  ls 
+   47  rm -r -i prueba01
+   48  ls
+   49  clear
+   50  cd
+   51  pwd
+   52  ls
+   53  cd prueba01
+   54  ls
+   55  rm -r -i prueba01
+   56  clear
+   57  pwd
+   58  cd
+   59  ls
+   60  rm -r -i prueba01
+   61  cd
+   62  ls
+   63  mkdir ejercicios
+   64  ls
+   65  cd ejercicios
+   66  mk act1
+   67  pwd
+   68  ls
+   69  cd
+   70  mkdir ejercicio3
+   71  cd ejercicio3
+   72  touch a.txt
+   73  touch b.txt
+   74  c.txt
+   75  touch c.txt
+   76  ls
+   77  touch b.txt beta.txt
+   78  ls
+   79  rm -i beta.txt
+   80  mkdir sub1
+   81  ls
+   82  mv b.txt beta.txt
+   83  ls
+   84  mv c.txt
+   85  mv sub1/c.txt
+   86  mv c.txt sub1
+   87  ls
+   88  cd sub1
+   89  ls
+   90  pwd
+   91  mkdir ejercicio4
+   92  cd ejercicio4
+   93  mkdir originales respaldo
+   94  cd originales
+   95  touch a.txt
+   96  touch b.txt
+   97  touch c.txt
+   98  a_copia.txt
+   99  cp a.txt a_copia.txt
+  100  ls
+  101  cp -r /respaldo/
+  102  ls
+  103  cp -r*../respaldo/
+  104  cp -r respaldo
+  105  cp -r* respaldo
+  106  cp -r* ../respaldo/
+  107  cp -r*../respaldo/
+  108  ls
+  109  cp -r a.txt
+  110  cp -r a.txt ../respaldo/
+  111  ls
+  112  cp -r a_copia
+  113  cp -r a_copia.txt b.txt c.txt ../respaldo/
+  114  ls
+  115  cd ..
+  116  ls respaldo
+  117  mv originales/b.txt respaldo/
+  118  ls
+  119  pwd
+  120  cd
+  121  cd ..
+  122  ls
+  123  ls -l
+  124  clear
+  125  ls
+  126  cd
+  127  ls
+  128  cat ejercicios
+  129  cd ejercicios
+  130  ls
+  131  cd
+  132  cd ejercicio3
+  133  ls
+  134  cat a.txt
+  135  less a.txt
+  136  emacs
+  137  mkdir notas.txt
+  138  cd ..
+  139  ls
+  140  cd
+  141  ls
+  142  cd notas.txt
+  143  nano notas.txt
+  144  cat notas.txt
+  145  head -n 3 notas.txt
+  146  tail -n 2 notas.txt
+  147  less notas.txt
+  148  nano lista.txt
+  149  head lista.txt 
+  150  tail lista.txt
+  151  nano lista.txt
+  152  head lista.txt
+  153  tail -f lista.txt
+  154  nano lista.txt
+  155  cat notas.txt lista.txt
+  156  ps
+  157  mkdir practica3
+  158  cd practica3
+  159  echo "Hola mundo" > hola.txt
+  160  echo "Linux es divertido">notas.txt
+  161  ls -l 
+  162  ls -l > listado.txt
+  163  echo "Fin del listado">>listado.txt
+  164  cat listado.txt
+  165  grep lcc_icc_77/etc/passwd
+  166  grep lcc_icc_77/etc/passwd.
+  167  sleep 10&
+  168  ps
+  169  kill sleep
+  170  cd ..
+  171  tar -cvf practica3.tar practica3/
+  172  gzip practica3.tar
+  173  ls -lh
+  174  mkdir practicaI_lcc_icc_77
+  175  cd practicaI_lcc_icc_77
+  176  ej1.txt 
+  177  mkdir ej1.txt
+  178  touch ej1.txt
+  179  touch ej2.txt
+  180  touch ej3.txt
+  181  whoami
+  182  whoami > ej1.txt
+  183  -rm -i ej1.txt
+  184  rmdir ej1.txt
+  185  whoami > ej1.txt
+  186  hostdate
+  187  hostna,e
+  188  hostname
+  189  hostname >> ej1.txt
+  190  date
+  191  date >> ej1.txt
+  192  cat ej1.txt
+  193  mkdir trabajo/
+  194  cd 
+  195  cd practica
+  196  cd practicaI_lcc_icc_77
+  197  ls -l
+  198  cd trabajo
+  199  pwd
+  200  touch hola.txt
+  201  pwd
+  202  pwd > ej2.txt
+  203  ls -l trabajo/
+  204  ls -l trabajo
+  205  ls -l
+  206  pwd
+  207  cat ej2.txt
+  208  cd
+  209  ls -l trabajo
+  210  cd trabajo
+  211  cd practicaI_lcc_icc_77
+  212  cd trabajo
+  213  pwd
+  214  ls -i trabajo
+  215  ls -l trabajo
+  216  ls -l trabajo/
+  217  ls -l'
+  218  exit
+  219  ls -l'
+  220  exit
+  221  cd programacionI_lcc_icc_77
+  222  ls
+  223  cd practicaI_lcc_icc_77
+  224  cat ej3.txt
+  225  cat ej4.txt
+  226  cat ej3.txt
+  227  head -n 2 >> ej3.txt
+  228  cat ej3.txt
+  229  grep -i lcc_icc_77 /tmp/passwd
+  230  grep -i lcc_icc_77 /tmp/passwd > ej4.txt
+  231  cat ej4.txt
+  232  echo "Lo que hice fue buscar mi usuario con el comando grep -i lcc_icc_77 /tmp/passwd para asi luego mandarlo al ej4.txt y es el que sale " >> ej4.txt 
+  233  cat ej4.txt
+  234  grep -i "error" /tmp/log/messages
+  235  grep "error" /tmp/log/messages 
+  236  grep -i "error" /tmp/log/messages >> ej4.txt
+  237  cat ej4.txt
+  238  clear
+  239  sleep 60 &
+  240  ps
+  241  ps > ej5.txt
+  242  cat ej5.txt
+  243  kill 6134
+  244  ps > ej5.txt
+  245  cat ej5.txt
+  246  sleep 60 &
+  247  ps
+  248  kill 6183
+  249  ps
+  250  ps > ej5.txt
+  251  cat ej5.txt
+  252  sleep 60 &
+  253  kill 6189 >> ej5.txt
+  254  kill 6189 
+  255  kill 6205 >> ej5.txt 
+  256  cat ej5.txt
+  257  sleep 60 &
+  258  ps
+  259  ps > ej5.txt
+  260  cat ej5.txt
+  261  kill 6278
+  262  ps
+  263  ps > ej5.txt
+  264  cat ej5.txt
+  265  sleep 60 &
+  266  kill 6315 >> ej5.txt
+  267  kill 6324 >> ej5.txt
+  268  cat ej5.txt 
+  269  cd ..
+  270  ls
+  271  tar -cvf practicaI_lcc_icc_77.tar practica_lcc_icc_77
+  272  tar -cvf practicaI_lcc_icc_77.tar practicaI_lcc_icc_77
+  273  gzip practicaI_lcc_icc_77.tar
+  274  ls
+  275  history
+  276  cd ..
+  277  ls
+  278  cd ..
+  279  ls
+  280  clear
+  281  ls
+  282  cd ..
+  283  cd
+  284  cd practicaI_lcc_icc77
+  285  cd 
+  286  ls -l
+  287  cd practicaI_lcc_icc77
+  288  cd
+  289  cd ..
+  290  cd practicaI_lcc_icc77
+  291  ls
+  292  cd 
+  293  cd practicaI_lcc_icc_77
+  294  ls
+  295  cat ej6.txt
+  296  practicaI_lcc_icc_77 > ej6.txt
+  297  practicaI_lcc_icc_77.tar.gz > ej6.txt
+  298  cd
+  299  ls
+  300  cd practicaI_lcc_icc_77.tar.gz 
+  301  ls -l practicaI_lcc_icc_77.tar.gz > practicaI_lcc_icc_77/ej6.txt
+  302  cat practicaI_lcc_icc_77
+  303  cat practicaI_lcc_icc_77/ej6.txt
+  304  ls 
+  305  cd practicaI_lcc_icc_77
+  306  ls
+  307  cat ej6.txt
+  308  history > historial.txt
+  309  ls
+  310  cat historial.txt
+  311  ls
+  312  pwd
+  313  ls 
+  314  cd practicaI_lcc_icc_77
+  315  ls
+  316  cat ej1.txt
+  317  cat ej2.txt
+  318  cd trabajo 
+  319  ls
+  320  cat ej2.txt
+  321  mv ej2.txt /home/lcc_icc_77/practicaI_lcc_icc_77
+  322  cd ..
+  323  ls
+  324  cat ej2.txt
+  325  cat ej1.txt
+  326  cat ej2.txt
+  327  ls
+  328  cd trabajo
+  329  ls -l
+  330  cd ..
+  331  cat ej2.txt
+  332  ls -l
+  333  cd trabajo
+  334  ls -l
+  335  clear
+  336  ls
+  337  ls -l > ej2.txt
+  338  ls
+  339  cat ej2.txt
+  340  mv ej2.txt /home/lcc_icc_77/practicaI_lcc_icc_77
+  341  cd ..
+  342  ls
+  343  cat ej2.txt
+  344  cat ej3.txt
+  345  ls -l
+  346  ls -l > ej3.txt
+  347  ls
+  348  cat ej3.txt
+  349  ls
+  350  pwd
+  351  ls- la
+  352  ls -la
+  353  pwd
+  354  scp ~/practicaI_lcc_icc_77.tar.gz lcc_icc_instructor@148.225.111.155:/home/lcc_icc_instructor/ejercicio1/grupo2/
+  355  cp ~/practicaI_lcc_icc_77.tar.gz /tmp/icc/grupo2/ 
+  356  ls- la/tmp/icc/grupo2/ 
+  357  ls -la/tmp/icc/grupo2/ 
+  358  ls -l /tmp/icc/grupo2/ 
+  359  pwd
+  360  vim
+  361  pwd
+  362  vim archivo.txt
+  363  vim prueba.txt 
+  364  mkdir ejercicio2
+  365  pwd
+  366  cd ejercicio2
+  367  ls
+  368  ls -l
+  369  cd
+  370  ls 
+  371  ls -l
+  372  cd ejercicio2
+  373  scp /tmp/ejercicio2/ lcc_icc_77@148.225.111.155:/tmp/home/lcc_icc_77/
+  374  cp /tmp/ejercicio2/ lcc_icc_77@148.225.111.155:/tmp/home/lcc_icc_77/
+  375  cp /tmp/ejercicio2/historia_computacion.txt lcc_icc_77@148.225.111.155:/tmp/home/lcc_icc_77/
+  376  clear
+  377  cp /tmp/ejercicio2/".txt /home/lcc_icc_77/ejercicio2/
+  378  lol
+  379  popoz
+  380  :q
+  381  exit
+  382  clear
+  383  cp /tmp/ejercicio2/*.txt /home/lcc_icc_77/ejercicio2/
+  384  cd ejercicio2
+  385  ls
+  386  touch resultados.txt 
+  387  ls -i
+  388  ls -i > resultados.txt
+  389  cat resultados.txt
+  390  grep -i "Linux" /home/lcc_icc_77/ejercicio2/
+  391  grep -i "Linux" /home/lcc_icc_77/ejercicio2/practica_linux_texto.txt
+  392  grep -i "Linux" /home/lcc_icc_77/ejercicio2/historia_computacion.txt
+  393  head historia_computacion.txt >>resultados.txt
+  394  cat resultados.txt 
+  395  find ~/ejercicio2/ -name resultados.txt
+  396  find ~/ejercicio2/ -name *.txt
+  397  find ~/ejercicio2 -name *.txt
+  398  find ~/ejercicio2 -name "*.txt"
+  399  find ~/ejercicio2 -name "*.txt" >> resultados.txt
+  400  wget https://raw.githubusercontent.com/vim/vim/master/README.md
+  401  wget https://raw.githubusercontent.com/vim/vim/master/README.md >> resultados.txt
+  402  cat resulatos.txt
+  403  cat resultados.txt
+  404  historial.txt
+  405  historial
+  406  touch historial.txt
+  407  history > historial.txt
+  408  cat historial.txt
+  409  tar -cvf ejercicio2
+  410  tar -cvf ejercicio2.tar 
+  411  tar -cvf ejercicio2.tar /home/lcc_icc_77/ejer
+  412  gzip ejercicio2.tar
+  413  cd
+  414  ls
+  415  cd ejercicio 2
+  416  cd ejercicio2
+  417  mv ejercicio2.tar.gz ejercicio2_74.tar.gz
+  418  ls
+  419  cp temp/icc/grupo2
+  420  cp ejercicio2_74.tar.gz temp/icc/grupo2
+  421  ejercicio2_74.tar.gz 
+  422  cp /home/lcc_icc_77/ejercicio2_77.tat.gz ejercicio2_74.tar.gz temp/icc/grupo2
+  423  cp /home/lcc_icc_77/ejercicio2_77.tar.gz ejercicio2_74.tar.gz temp/icc/grupo2
+  424  cp /home/lcc_icc_77/ejercicio2_77.tar.gz temp/icc/grupo2
+  425  cp /home/lcc_icc_77/ejercicio2_77.tar.gz /tmp/icc/grupo2/
+  426  ls
+  427  cp ejercicio2_74.tar.gz /tmp/icc/
+  428  cp ejercicio2_74.tar.gz /tmp/icc/grupo2/
+  429  cp ejercicio2_74.tar.gz /tmp/icc/grupo2
+  430  ls
+  431  cd ejercicio2
+  432  ls
+  433  mv ejercicio2_74.tar.gz ejercicio2_77.tar.gz 
+  434  ls
+  435  cp ejercicio2_77.tar.gz /tmp/icc/grupo2/
+  436  history
+  437  ls -la
+  438  groups
+  439  id
+  440  ayuda
+  441  ls -l
+  442  touch balatro.txt
+  443  clear
+  444  ls -l
+  445  rm balatro.txt
+  446  ls -l
+  447  history
+  448  clear
+  449  ls -l
+  450  cat /etc/passwd
+  451  ls 
+  452  cd
+  453  ls
+  454  mkdir respaldos
+  455  ls
+  456  cd respaldos
+  457  ls
+  458  `
+  459  q
+  460  dasdas
+  461  1
+  462  `
+  463  ~
+  464  cp -r /tmp/archivos /home/lcc_icc_77
+  465  ls
+  466  cp -r /tmp/archivos/home/lcc_icc_77
+  467  cp -r /tmp/archivos /home/lcc_icc_77
+  468  ls -la
+  469  cp -r /tmp/archivos /home/lcc_icc_77
+  470  cd
+  471  ls
+  472  ~
+  473  cd archivos
+  474  ls
+  475  tar -cvf archivos_comprimidos/
+  476  tar -cvf archivos_comprimidos
+  477  tar -cvf archivos_comprimidos respaldos/
+  478  tar -cvf archivos_comprimidos.tar respaldos/
+  479  cd
+  480  ls
+  481  tar -cvf archivos_comprimidos.tar respaldos/
+  482  ls
+  483  gzip archivo_comprimidos.tar
+  484  cd respaldos
+  485  gzip archivo_comprimidos.tar
+  486  ls
+  487  ls -la
+  488  cd
+  489  gzip archivo_comprimidos.tar
+  490  gzip archivo_comprimidos.tar respaldos
+  491  gzip archivos_comprimidos.tar respaldos/
+  492  ls
+  493  cd respaldos
+  494  ls
+  495  ls -la
+  496  gzip archivo_comprimidos.tar respaldos
+  497  cd
+  498  gzip archivo_comprimidos.tar respaldos/
+  499  gzip archivo_comprimidos.tar 
+  500  gzip archivo_comprimidos.tar respaldos/
+  501  gzip archivo_comprimidos.tar 
+  502  cd respaldos
+  503  gzip archivo_comprimidos.tar 
+  504  gzip archivo_comprimidos.tar respaldos/
+  505  cd
+  506  ls -la
+  507  ls
+  508  cd archivos/
+  509  ls
+  510  gzip archivo_comprimidos.tar respaldos/
+  511  ls
+  512  mv archivos_comprimidos.tar.gz respaldo_2025-10-13_10-30-55.tar.gz
+  513  ls
+  514  scp -r respaldo_2025-10-13_10-30-55.tar.gz/home/lcc_icc_77: /home/r
+  515  cd
+  516  ls
+  517  cd respaldos
+  518  ls
+  519  cd 
+  520  cd archivos
+  521  ls
+  522  ~
+  523  cd
+  524  cd respaldos/
+  525  scp lcc_icc_77@148.225.111.155:home/lcc_icc_77/archivos/respaldo_2025-10-13_10-30-55.tar.gz /home/lcc_icc_77/respaldos
+  526  cd
+  527  cd respaldos
+  528  ls
+  529  cd
+  530  chmod +x archivo
+  531  ls
+  532  cd archivos/
+  533  ls
+  534  ./respaldo_2025-10-13_13-30-55.tar.gz
+  535  cd
+  536  ls
+  537  mv archivo_comprimidos.tar.gz respaldo_2025-10-13_10-30-55.tar.gz
+  538  cd
+  539  ls
+  540  bin
+  541  bin archivo
+  542  cd archivos
+  543  ls
+  544  cd archivos_comprimidos/
+  545  ls
+  546  car archivo_prueba.zip 
+  547  cat f_2.txt 
+  548  61;4;6;7;14;21;22;23;24;28;32;42;52c
+  549  cd
+  550  ls
+  551  clear
+  552  chmod +x archivos
+  553  ./archivos.sh
+  554  ./archivos
+  555  cd archivos/
+  556  ls
+  557  crontab -e
+  558  ls
+  559  cp -r /tmp/archivos ~/
+  560  ls
+  561  nano respaldo.sh
+  562  chmod +x respaldo.sh
+  563  ./respaldo.sh
+  564  crontab -e
+  565  cron
+  566  ./respaldo.sh
+  567  clear
+  568  ./respaldo.sh
+  569  ls -l ~/respaldo.sh
+  570  ls -l ~/respaldo
+  571  ls -l ~/respaldos
+  572  crontab-r
+  573  crontab -r
+  574  ln -s /home/sharedDir/dir_lcc_icc_01/ archivodetodosxdlol
+  575  ls -la
+  576  uname -a
+  577  w
+  578  pwd
+  579  ps
+  580  ls -l
+  581  ~
+  582  date
+  583  ls
+  584  top
+  585  pwd
+  586  ls
+  587  mkdir ejercicio_5
+  588  ls
+  589  cd ejercicio_5
+  590  touch practica.txt
+  591  vim practica.txt
+  592  cat practica.txt 
+  593  cp practica.txt ~/
+  594  ls
+  595  scp practica.txt
+  596  cp practica.txt /home/lcc_icc_77/ejercicio_5/
+  597  ls
+  598  scp practica.txt /home/lcc_icc_77/ejercicio_5/
+  599  scp copia_practica.txt /home/lcc_icc_77/ejercicio_5/
+  600  scp practica.txt /home/lcc_icc_77/ejercicio_5/
+  601  cp practica.txt copia_practica.txt
+  602  ls
+  603  chmod 600 copia_practica.txt 
+  604  ls -l copia_practica.txt 
+  605  mkdir historia_comandos.txt
+  606  ls
+  607  cd historia_comandos.txt/
+  608  ls
+  609  touch historia_comandos.txt 
+  610  history > historia_comandos.txt 
+  611  cat historia_comandos.txt 
+  612  ls
+  613  cd
+  614  cd ejercicio_5
+  615  ls
+  616  cd historia_comandos.txt/
+  617  ls
+  618  cd
+  619  cd ejercicio_5
+  620  ls
+  621  rm -rf historia_comandos.txt/
+  622  ls
+  623  history > historia_comandos.txt 
